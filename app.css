@@ -1,0 +1,13 @@
+.title{
+    text-align: center;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration:underline;
+    color: burlywood;
+}
+
+.input{
+    height: 50px;
+    color : red;
+    background-color: red;
+}
